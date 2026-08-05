@@ -12,6 +12,7 @@ A. Hospital operations
   - Penyakit apa yang paling sering menyebabkan admission?
   - Berapa persentase pasien yang kembali dirawat dalam 30 hari?</br>
 </br>
+
 B. Bed occupancy dan ICU
   - Bagaimana tingkat keterisian tempat tidur setiap hari?
   - Ward mana yang memiliki occupancy rate tertinggi?
@@ -19,11 +20,13 @@ B. Bed occupancy dan ICU
   - Berapa persentase penggunaan ICU?
   - Berapa rata-rata bed turnover per ward?</br>
 </br>
+
 C. Staff workload
   - Departemen mana yang memiliki beban kerja staf tertinggi?
   - Apakah jumlah staf seimbang dengan jumlah pasien?
   - Hari apa yang memiliki patient-to-staff ratio tertinggi?</br>
-</br>
+</br
+  
 D. Billing
   - Berapa total nilai tagihan per departemen?
   - Berapa persentase tagihan yang masih pending?
