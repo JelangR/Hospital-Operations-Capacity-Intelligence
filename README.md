@@ -25,7 +25,7 @@ C. Staff workload
   - Departemen mana yang memiliki beban kerja staf tertinggi?
   - Apakah jumlah staf seimbang dengan jumlah pasien?
   - Hari apa yang memiliki patient-to-staff ratio tertinggi?</br>
-</br
+</br>
   
 D. Billing
   - Berapa total nilai tagihan per departemen?
@@ -37,29 +37,18 @@ D. Billing
 
 ## Dataset
 
-Dataset terdiri dari beberapa tabel rumah sakit dengan struktur dan granularitas yang berbeda, meliputi data admission, patient, ward, bed, department, disease, employee, doctor, staff assignment, billing, billing detail, dan patient diagnostic.
+Data terdiri dari 45,000 admission, 30,000 patien, 27 ward, 415 bed, 11 department, 20 disease, 500 employee, 98 doctor, 45,000 transaction, dan 112,402 transaction detail. Data tersebut mencakup rentang waktu beberapa tahun 2020–2025 dan mengikuti desain basis data relasional yang dinormalisasi.
+Sumber: [Hospital Management Information System (HMIS) Dataset](https://www.kaggle.com/datasets/shalakagangurde/hospital-hmis-dataset-for-healthcare-analytics)
 
-Data digunakan untuk mensimulasikan proses integrasi multi-source healthcare data yang kemudian dibersihkan, divalidasi, digabungkan, dan diolah menjadi analytical datasets untuk kebutuhan hospital operations analytics.
-
-Dataset utama mencakup:
-
-* **45,000 admissions**
-* **30,000 patients**
-* Data departemen, ward, dan bed
-* Data disease dan patient diagnostic
-* Data employee, doctor, dan staff assignment
-* Data billing dan billing detail
 
 ## Metodologi
 
-1. **Data loading** — memuat berbagai tabel rumah sakit dari dataset HMIS.
-2. **Data quality assessment** — pengecekan jumlah baris, kolom, missing value, duplikat, tipe data, dan unique values.
-3. **Data preprocessing** — melakukan pembersihan dan validasi data untuk memastikan data siap dianalisis.
-4. **Data integration** — menghubungkan berbagai tabel berdasarkan key seperti patient, admission, department, ward, bed, disease, dan billing.
-5. **Feature engineering** — membuat metrik seperti Length of Stay (LOS), bed occupancy rate, ICU utilization, bed turnover, admissions per staff, dan 30-day readmission.
-6. **Exploratory Data Analysis** — menganalisis pola hospital operations, capacity utilization, staff workload, dan billing.
-7. **Statistical analysis** — melakukan pengujian statistik untuk mengevaluasi perbedaan LOS dan hubungan antara LOS dengan total billing.
-8. **Business insight & recommendation** — menerjemahkan hasil analisis menjadi insight dan rekomendasi untuk mendukung pengambilan keputusan operasional.
+1. **Data quality assessment**: pengecekan jumlah baris, kolom, missing value, duplikat, tipe data, dan unique values.
+2. **Data integration**: menghubungkan berbagai tabel berdasarkan key seperti patient, admission, department, ward, bed, disease, dan billing.
+3. **Feature engineering**: membuat metrik seperti Length of Stay (LOS), bed occupancy rate, ICU utilization, bed turnover, admissions per staff, dan 30-day readmission.
+4. **Exploratory Data Analysis**: menganalisis pola hospital operations, capacity utilization, staff workload, dan billing.
+5. **Statistical analysis**: melakukan pengujian statistik untuk mengevaluasi perbedaan LOS dan hubungan antara LOS dengan total billing.
+6. **Business insight & recommendation**: menerjemahkan hasil analisis menjadi insight dan rekomendasi untuk mendukung pengambilan keputusan operasional.
 
 ## Key Findings
 
@@ -138,30 +127,14 @@ Temuan ini menunjukkan bahwa peningkatan LOS tidak secara langsung berkaitan den
 
 ## Tools
 
-Python (pandas, numpy, matplotlib, seaborn, scipy) digunakan untuk data cleaning, preprocessing, data integration, feature engineering, exploratory data analysis, statistical analysis, dan visualization.
-
-Tableau / Power BI digunakan untuk membangun interactive dashboard untuk monitoring hospital operations, capacity utilization, staff workload, dan billing performance.
+**Python**: pandas, numpy, matplotlib, seaborn, scipy
 
 ## Repo Structure
 
-```text
-├── Hospital_Operations_&_Capacity_Intelligence.ipynb
+```
 ├── images/
 ├── data/
-│   ├── admission.csv
-│   ├── patient.csv
-│   ├── ward.csv
-│   ├── bed.csv
-│   ├── department.csv
-│   ├── disease.csv
-│   ├── employee.csv
-│   ├── doctor.csv
-│   ├── staff_assignment.csv
-│   ├── billing.csv
-│   ├── billing_detail.csv
-│   └── patient_diagnostic.csv
-├── dashboard/
-│   └── hospital_operations_dashboard.pbix
+├── notebook.ipynb
 └── README.md
 ```
 
@@ -169,11 +142,5 @@ Tableau / Power BI digunakan untuk membangun interactive dashboard untuk monitor
 
 ```bash
 pip install pandas numpy matplotlib seaborn scipy
-jupyter notebook "Hospital_Operations_&_Capacity_Intelligence.ipynb"
+jupyter notebook "notebook.ipynb"
 ```
-
-Kemudian jalankan seluruh cell notebook secara berurutan untuk melakukan proses data loading, data preprocessing, data integration, exploratory data analysis, statistical analysis, dan menghasilkan insight.
-
----
-
-*Dataset digunakan untuk tujuan pembelajaran dan portofolio.*
