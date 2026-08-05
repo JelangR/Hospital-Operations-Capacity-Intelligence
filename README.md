@@ -37,7 +37,7 @@ D. Billing
 
 ## Dataset
 
-Data terdiri dari 45,000 admission, 30,000 patien, 27 ward, 415 bed, 11 department, 20 disease, 500 employee, 98 doctor, 45,000 transaction, dan 112,402 transaction detail. Data tersebut mencakup rentang waktu beberapa tahun 2020–2025 dan mengikuti desain basis data relasional yang dinormalisasi.
+Data terdiri dari 45,000 admission, 30,000 patient, 27 ward, 415 bed, 11 department, 20 disease, 500 employee, 98 doctor, 45,000 transaction, dan 112,402 transaction detail. Data tersebut mencakup rentang waktu beberapa tahun 2020–2025 dan mengikuti desain basis data relasional yang dinormalisasi.
 Sumber: [Hospital Management Information System (HMIS) Dataset](https://www.kaggle.com/datasets/shalakagangurde/hospital-hmis-dataset-for-healthcare-analytics)
 
 
@@ -86,7 +86,7 @@ Coefficient of Variation (CV) sebesar **0.36** menunjukkan adanya variasi beban 
 
 ---
 
-**Billing Performance**
+**Billing**
 
 ![Billing by Department](images/billing_by_department.png)
 
@@ -102,18 +102,16 @@ Biaya kamar merupakan komponen terbesar dalam total billing dengan nilai sekitar
 
 ![LOS vs Billing](images/los_vs_billing.png)
 
-Analisis korelasi Pearson menunjukkan bahwa **Length of Stay tidak memiliki hubungan linear yang signifikan dengan Total Billing**, dengan nilai korelasi `r = 0.001` dan `p-value = 0.7813`.
+Analisis korelasi Pearson menunjukkan bahwa **Length of Stay tidak memiliki hubungan linear yang signifikan dengan Total Billing**, dengan nilai korelasi `r = 0.001` dan `p-value = 0.7813`. Temuan ini menunjukkan bahwa peningkatan LOS tidak secara langsung berkaitan dengan peningkatan total billing pada dataset yang dianalisis.
 
-Temuan ini menunjukkan bahwa peningkatan LOS tidak secara langsung berkaitan dengan peningkatan total billing pada dataset yang dianalisis.
-
-## Rekomendasi Aksi
+## Recommendations
 
 | Area                 | Aksi Utama                                                                                                                  |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| Hospital Operations  | Prioritaskan perencanaan resource pada departemen dengan volume admission tinggi seperti Surgery, Emergency, dan Pediatrics |
-| Bed Occupancy & ICU Utilization    | Optimalkan distribusi dan utilisasi bed berdasarkan pola occupancy dan patient flow                           |
-| Staff Workload      | Evaluasi utilisasi ICU dan sesuaikan kapasitas dengan pola kebutuhan pasien                                                  |
-| Billing Performance   | Review distribusi staf terutama pada Pediatrics, Surgery, dan Emergency berdasarkan admissions per staff                   |
+| Hospital Operations  | Secara keseluruhan, operasional rumah sakit menunjukkan kondisi yang relatif stabil dengan pengelolaan alur pasien yang cukup baik. Namun, manajemen perlu memberikan perhatian lebih pada departemen dengan volume pasien tinggi, kebutuhan kapasitas ICU, periode pelayanan tersibuk, penyakit dengan jumlah kasus terbanyak, serta faktor-faktor yang memengaruhi LOS dan readmission pasien.                                                                          |
+| Bed Occupancy & ICU Utilization    | Secara keseluruhan, rumah sakit memiliki kapasitas tempat tidur yang cukup besar dibandingkan tingkat penggunaannya. Tidak ditemukan indikasi terjadinya kelebihan kapasitas, baik pada bangsal umum maupun ICU. Namun, rendahnya tingkat okupansi juga perlu dievaluasi dari sisi efisiensi pemanfaatan sumber daya. Manajemen dapat meninjau kembali distribusi tempat tidur antarbangsal, kebutuhan tenaga kesehatan, serta kemungkinan optimalisasi kapasitas agar fasilitas yang tersedia dapat digunakan secara lebih efektif tanpa mengurangi kesiapan rumah sakit menghadapi peningkatan jumlah pasien.                            |
+| Staff Workload      | Secara keseluruhan, rumah sakit memiliki pola beban kerja harian yang relatif stabil, tetapi masih terdapat ketimpangan beban kerja antardepartemen. Manajemen disarankan untuk memprioritaskan evaluasi kebutuhan tenaga kerja di Pediatrics, Surgery, dan Emergency serta melakukan redistribusi atau penambahan staf agar beban kerja menjadi lebih seimbang dan kualitas pelayanan tetap terjaga.                                                                             |
+| Billing             | Secara keseluruhan, analisis billing menunjukkan bahwa rumah sakit memiliki nilai tagihan yang besar dengan kontribusi utama berasal dari departemen dengan volume pasien tinggi dan biaya kamar sebagai komponen pengeluaran terbesar. Namun, tingginya proporsi tagihan yang masih pending menjadi perhatian penting dari sisi manajemen keuangan. Selain itu, karena LOS tidak menunjukkan hubungan signifikan dengan total billing, pengelolaan pendapatan rumah sakit sebaiknya tidak hanya berfokus pada durasi rawat inap, tetapi juga pada optimalisasi komponen layanan dan biaya yang memberikan kontribusi terbesar terhadap total tagihan.|
 
 ## Tools
 
