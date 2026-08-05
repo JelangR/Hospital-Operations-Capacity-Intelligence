@@ -100,10 +100,6 @@ Sebanyak **58% total biaya ditanggung oleh asuransi**, sedangkan sekitar **42% d
 
 Biaya kamar merupakan komponen terbesar dalam total billing dengan nilai sekitar **$1.16 billion atau 78.61%** dari total tagihan.
 
----
-
-**Statistical Finding: LOS vs Billing**
-
 ![LOS vs Billing](images/los_vs_billing.png)
 
 Analisis korelasi Pearson menunjukkan bahwa **Length of Stay tidak memiliki hubungan linear yang signifikan dengan Total Billing**, dengan nilai korelasi `r = 0.001` dan `p-value = 0.7813`.
@@ -115,15 +111,9 @@ Temuan ini menunjukkan bahwa peningkatan LOS tidak secara langsung berkaitan den
 | Area                 | Aksi Utama                                                                                                                  |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Hospital Operations  | Prioritaskan perencanaan resource pada departemen dengan volume admission tinggi seperti Surgery, Emergency, dan Pediatrics |
-| Capacity Planning    | Optimalkan distribusi dan utilisasi bed berdasarkan pola occupancy dan patient flow                                         |
-| ICU Management       | Evaluasi utilisasi ICU dan sesuaikan kapasitas dengan pola kebutuhan pasien                                                 |
-| Workforce Planning   | Review distribusi staf terutama pada Pediatrics, Surgery, dan Emergency berdasarkan admissions per staff                    |
-| Peak Period Planning | Gunakan pola hari dan bulan dengan volume pasien tinggi sebagai dasar perencanaan staffing                                  |
-| Billing Management   | Tingkatkan monitoring dan follow-up terhadap billing yang masih pending                                                     |
-| Cost Management      | Evaluasi struktur biaya kamar karena menjadi komponen terbesar dalam total billing                                          |
-| Revenue Analysis     | Identifikasi faktor lain selain LOS yang berpengaruh terhadap total billing                                                 |
-
-**Prioritas utama** adalah melakukan evaluasi distribusi tenaga kerja pada departemen dengan workload tinggi, mengoptimalkan pemanfaatan kapasitas tempat tidur, serta memperkuat monitoring terhadap outstanding billing.
+| Bed Occupancy & ICU Utilization    | Optimalkan distribusi dan utilisasi bed berdasarkan pola occupancy dan patient flow                           |
+| Staff Workload      | Evaluasi utilisasi ICU dan sesuaikan kapasitas dengan pola kebutuhan pasien                                                  |
+| Billing Performance   | Review distribusi staf terutama pada Pediatrics, Surgery, dan Emergency berdasarkan admissions per staff                   |
 
 ## Tools
 
@@ -142,5 +132,5 @@ Temuan ini menunjukkan bahwa peningkatan LOS tidak secara langsung berkaitan den
 
 ```bash
 pip install pandas numpy matplotlib seaborn scipy
-jupyter notebook "notebook.ipynb"
+jupyter notebook notebook.ipynb
 ```
