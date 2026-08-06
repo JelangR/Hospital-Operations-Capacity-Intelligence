@@ -122,8 +122,9 @@ Analisis korelasi Pearson menunjukkan bahwa **Length of Stay tidak memiliki hubu
 ```
 ├── images/
 ├── data/
-├── notebook.ipynb
-└── README.md
+├── README.md
+├── anlysis_deck.pptx
+└── notebook.ipynb
 ```
 
 ## How to Run
