@@ -1,0 +1,7 @@
+department_name,total_admission,avg_los,emergency_pct
+Emergency,8777,4.69,39.63
+ICU,4040,9.98,38.74
+Internal Medicine,7695,4.66,40.55
+Orthopedics,5924,4.68,40.82
+Pediatrics,8438,4.69,39.75
+Surgery,10126,4.67,40.9

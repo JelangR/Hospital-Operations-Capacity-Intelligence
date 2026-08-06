@@ -1,0 +1,28 @@
+ward_id,ward_name,ward_type,total_beds,department_id,n_admissions,bed_turnover
+9,Internal Medicine Ward 4,General,10,2,233,23.3
+1,Emergency Ward 1,General,10,1,222,22.2
+21,Orthopedics Ward 1,General,15,5,330,22.0
+14,Surgery Ward 4,Private,15,3,325,21.67
+22,Orthopedics Ward 2,General,15,5,325,21.67
+7,Internal Medicine Ward 2,Private,15,2,323,21.53
+3,Emergency Ward 3,General,10,1,213,21.3
+19,Pediatrics Ward 4,Semi-Private,10,4,212,21.2
+6,Internal Medicine Ward 1,Private,10,2,210,21.0
+20,Pediatrics Ward 5,General,15,4,313,20.87
+2,Emergency Ward 2,Private,15,1,309,20.6
+18,Pediatrics Ward 3,Semi-Private,15,4,307,20.47
+8,Internal Medicine Ward 3,General,10,2,202,20.2
+13,Surgery Ward 3,Private,20,3,403,20.15
+15,Surgery Ward 5,General,15,3,297,19.8
+4,Emergency Ward 4,General,20,1,394,19.7
+23,Orthopedics Ward 3,Semi-Private,20,5,379,18.95
+16,Pediatrics Ward 1,Semi-Private,10,4,189,18.9
+5,Emergency Ward 5,General,20,1,374,18.7
+11,Surgery Ward 1,General,20,3,373,18.65
+12,Surgery Ward 2,General,20,3,372,18.6
+17,Pediatrics Ward 2,General,20,4,359,17.95
+10,Internal Medicine Ward 5,General,20,2,344,17.2
+26,ICU Ward 3,ICU,15,6,166,11.07
+27,ICU Ward 4,ICU,20,6,213,10.65
+24,ICU Ward 1,ICU,10,6,105,10.5
+25,ICU Ward 2,ICU,20,6,202,10.1
